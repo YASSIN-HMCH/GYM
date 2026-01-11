@@ -74,7 +74,6 @@ function Home() {
 
   return (
     <>
-    
     <div className="navbar-area bg-black">
       {/* Bootstrap Navbar */}
       <nav className="navbar navbar-expand-lg navbar-light bg-light">

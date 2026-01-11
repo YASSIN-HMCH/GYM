@@ -1,0 +1,76 @@
+
+#abs {
+    max-width: 46%;
+    float: left;
+    margin-right: 40px;
+}
+
+.wrapper {
+    margin: 30px auto; /* Center the wrapper on the page */
+    max-width: 90%; /* Add some padding on smaller screens */
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; /* Allow elements to wrap on smaller screens */
+    gap: 20px;
+    
+}
+h2 {
+    background-color: #40E0D0; /* Teal for a modern look */
+    width: 55%;
+    padding: 5px 2px; /* Add some padding for better spacing */
+    border-radius: 5px; /* Rounded corners for a smoother appearance */
+    text-align: center; /* Center-align the text */
+    font-size: 1.8em; /* Adjust font size for better readability */
+    font-style: italic;
+    margin-bottom: 20px; /* Add spacing below the heading */
+    color: #fff; /* White text for better contrast */
+}
+.text-box {
+    flex: 1; /* Allow text box to grow and shrink as needed */
+    min-width: 300px; /* Prevent the text box from becoming too small */
+}
+
+li {
+    font-style: italic;
+    font-size: large;
+}
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.5em; /* Slightly smaller font on medium screens */
+        width: 100%; /* Make the image take full width */
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.2em; /* Further reduce font size on small screens */
+        width: 100%; /* Make the image take full width */
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #abs {
+        max-width: 100%; /* Make the image take full width */
+        float: none; /* Reset float */
+        margin-right: 0; /* Remove the margin */
+        margin-bottom: 20px; /* Add spacing below the image */
+    }
+
+    .wrapper {
+        flex-direction: column; /* Stack elements vertically */
+    }
+    .text-box {
+        text-align: center; /* Center-align text for smaller screens */
+    }
+
+    li {
+        font-size: medium; /* Adjust font size for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    li {
+        font-size: small; /* Further reduce font size on very small screens */
+    }
+}

@@ -1,0 +1,142 @@
+.custom-cards-container {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+.card {
+  flex: 1 1 calc(22% - 16px); /* 5 cards per row with gap */
+  max-width: calc(22% - 16px); /* Prevent cards from growing larger */
+  box-sizing: border-box; /* Ensure padding is included in width */
+  margin: 8px;
+}
+
+.card-body:hover {
+  background-color: rgb(67, 67, 67); /* Change background color on hover */
+  transform: scale(1.02); /* Slightly enlarge the card body */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add a subtle shadow effect */
+  border-radius: 6px;
+}
+
+
+#img1{
+  margin-right: 5px;
+}
+
+@media (max-width: 1200px) {
+  /* For medium screens, switch to 2 cards per row */
+  .card {
+    flex: 1 1 calc(50% - 16px); 
+    max-width: calc(50% - 16px);
+  } #img1{
+    width: 20%;
+  }
+}
+@media (max-width: 576px) {
+  /* For extra small screens, switch to 1 card per row */
+  .card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  #img1{
+    width: 23%;
+  }
+}
+
+
+
+ /* WHY CHOOSE US*/
+/* General Container */
+.content-container {
+  padding: 20px;
+  padding-top: 45px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Row Layout */
+.content-row {
+  display: flex;
+  flex-wrap: wrap; /* Ensures responsiveness for smaller screens */
+  gap: 20px; /* Adds spacing between elements */
+  align-items: center;
+}
+
+/* Image Styling */
+.content-image {
+  flex: 1; /* Takes up equal space */
+  max-width: 60%; /* Ensures image occupies up to half the row width */
+}
+.content-image img {
+  width: 100%; /* Responsive image */
+  height: auto; /* Maintains aspect ratio */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Text Content Styling */
+.content-text {
+  flex: 1; /* Takes up equal space */
+  max-width: 40%; /* Ensures text occupies up to half the row width */
+}
+.content-text h3 {
+  font-size: 3.2rem;
+  font-style: italic;
+  font-weight: bold;
+  margin-top:-90px;
+  margin-bottom: 25px;
+  color: #fa1303;
+}
+.content-text p {
+  font-size: 1.09rem;
+  line-height: 1.5;
+  color: #ffffff;
+}
+.para{
+  font-size: 1.05rem;
+  font-style: oblique;
+}
+.he1{
+  letter-spacing: 0.5cm;
+  font-style: oblique;  
+}
+span{
+  font-size: 3.5rem;
+  margin-left: 25px;
+  color: #fa1303;
+  font-weight: bold;
+  letter-spacing: 0.3cm;
+}
+.price{
+  letter-spacing: 0.03cm;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+  .content-row {
+    flex-direction: column; /* Stacks the image and text vertically */
+    text-align: center; /* Center-aligns text for better appearance */
+  }
+  .content-image, .content-text {
+    max-width: 100%; /* Full-width for smaller screens */
+  }
+  .content-text h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top:10px;
+    margin-bottom: 18px;
+    
+  }
+}
+@media (max-width: 1200px){
+  
+  .content-text h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top:10px;
+    margin-bottom: 14px;
+    
+  }
+}

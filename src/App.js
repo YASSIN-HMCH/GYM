@@ -1,9 +1,9 @@
 import React from "react";
 import { BrowserRouter , Routes, Route} from 'react-router-dom';
 import Home from "./client/Home";
-import Service from "./client/Service";
 import Chest from "./client/Chest";
 import Shoulders from "./client/Shoulders";
+import Abs from "./client/Abs";
 
 
 function App() {
@@ -13,8 +13,9 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/Chest" element={<Chest />} />
+        <Route path="/Abs" element={<Abs />} />
         <Route path="/Shoulders" element={<Shoulders />} />
-        <Route path="/service" element={<Service />} />
+
       </Routes>
     </BrowserRouter>
     </>

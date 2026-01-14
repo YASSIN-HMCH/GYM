@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link } from 'react-router-dom';
 
 const Navbar = () => {
@@ -66,19 +65,14 @@ const Navbar = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link className="dropdown-item" to="/Shoulders">
-                    Forearm (Hands)
+                    <Link className="dropdown-item" to="/Hands">
+                    Hands
                     </Link>
                   </li>
                   
                   <li>
-                    <Link className="dropdown-item" to="/index-3">
-                      Calf (legs)
-                    </Link>
-                  </li>
-                  <li>
-                    <Link className="dropdown-item" to="/index-2">
-                    Hamstrings
+                    <Link className="dropdown-item" to="/Legs">
+                      legs
                     </Link>
                   </li>
                   <li>
@@ -86,31 +80,8 @@ const Navbar = () => {
                       Back muscle
                     </Link>
                   </li>
-                  <li>
-                    <Link className="dropdown-item" to="/Shoulders">
-                      Triceps
-                    </Link>
-                  </li>
-                  <li>
-                    <Link className="dropdown-item" to="/Shoulders">
-                      Biceps
-                    </Link>
-                  </li>
-                  
-                  <li>
-                    <Link className="dropdown-item" to="/Shoulders">
-                      Quadriceps
-                    </Link>
-                  </li>
-                  <li>
-                    <Link className="dropdown-item" to="/Shoulders">
-                    Shoulders
-                    </Link>
-                  </li>
-                  
                 </ul>
               </li>
-
               {/* About */}
               <li className="nav-item">
                 <Link className="nav-link"  onClick={(e) => handleScroll(e, "Why")}>

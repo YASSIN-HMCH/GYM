@@ -1,12 +1,10 @@
-import React from "react";
-import { Link } from "react-router-dom";
 import ".//Chest.css";
 import Navbar from "./Navbar";
 
 function Chest(){
     return(
         <>
-        <Navbar />
+        <Navbar/>
     <div className=" container  wrapper">  
     <img src="/images/ChestMove.png" alt="" className="img-thumbnail border border-3  border-info" id="abs" />
     <div className="text-box">

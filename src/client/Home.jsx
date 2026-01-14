@@ -210,14 +210,14 @@ function Home() {
        Join Now
       </a>
     </div>
-  </div>
+    </div>
 
+  </div>
+  </div>
+    
 </div>
 </div>
-    
-    </div>
-    </div>
-    
+
     </>
   );
 }
